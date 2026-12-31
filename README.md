@@ -28,7 +28,14 @@ The chip build succeeds, but has not been tried on a real BattleBoy yet. Build i
 
 ```sh
 cargo build --release
-../bb_common/tools/flash.sh <built_file>
+../../bb_common/tools/flash.sh <built_file>
+```
+
+`flash.sh` needs Linux. On a Mac, hold seat 1's Select while the board powers up, then make a UF2 file in `fw/` and copy it onto the `RP2350` drive:
+
+```sh
+python3 ../../bb_common/tools/elf2uf2.py target/thumbv8m.main-none-eabihf/release/pie-rush pie-rush.uf2
+cp pie-rush.uf2 /Volumes/RP2350/
 ```
 
 Board console: `demo` plays itself; `island 3` starts at island 3's raft.
