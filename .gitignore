@@ -1,0 +1,6 @@
+target/
+video/
+art/*-3x.png
+art/cut.png
+art/gen.png
+__pycache__/

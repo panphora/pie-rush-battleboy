@@ -1,0 +1,8 @@
+[package]
+name = "pie-rush-game"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Pie Rush's rules and drawing, with no hardware in them"
+
+[dependencies]
